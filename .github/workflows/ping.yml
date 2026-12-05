@@ -8,4 +8,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping Supabase REST
-        run: curl -sf "https://fitnpvidmrewatdapcmx.supabase.co/rest/v1/accounts?select=id&limit=1" -H "apikey: sb_publishable_aL33s3-PvFCaTQ328LY2uQ_dWG1MMYQ" -H "Authorization: Bearer sb_publishable_aL33s3-PvFCaTQ328LY2uQ_dWG1MMYQ"
+        run: |
+          curl -sf "https://fitnpvidmrewatdapcmx.supabase.co/rest/v1/accounts?select=id&limit=1" -H "apikey: sb_publishable_aL33s3-PvFCaTQ328LY2uQ_dWG1MMYQ" -H "Authorization: Bearer sb_publishable_aL33s3-PvFCaTQ328LY2uQ_dWG1MMYQ"
